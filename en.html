@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deivy Hernández, Resume</title>
+<style>
+  @page { size: A4; margin: 10mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Charter", "Georgia", serif; font-size: 9.2pt; line-height: 1.28; color: #111; margin: 0; }
+  h1 { font-size: 19pt; letter-spacing: 1.5px; text-align: center; margin: 0; }
+  .headline { text-align: center; font-weight: bold; font-size: 10.5pt; margin: 2px 0 2px; }
+  .contact { text-align: center; font-size: 8.8pt; color: #333; margin-bottom: 4px; }
+  .contact a { color: #333; text-decoration: none; }
+  h2 { font-size: 10pt; letter-spacing: 1px; text-transform: uppercase; border-bottom: 1.2px solid #111; padding-bottom: 1px; margin: 7px 0 3px; }
+  p { margin: 0; text-align: justify; }
+  .job { display: flex; justify-content: space-between; margin-top: 5px; }
+  .job .role { font-weight: bold; }
+  .job .role em { font-weight: normal; }
+  .job .dates { white-space: nowrap; padding-left: 8px; }
+  ul { margin: 1px 0 0; padding-left: 15px; }
+  li { margin: 0 0 1.5px; text-align: justify; }
+  table.skills { border-collapse: collapse; width: 100%; }
+  table.skills td { vertical-align: top; padding: 0 0 2px; }
+  table.skills td:first-child { font-weight: bold; width: 22%; padding-right: 8px; }
+
+  @media screen {
+    html { background: #f2f2f0; }
+    body { max-width: 210mm; margin: 24px auto; padding: 12mm 14mm; background: #fff; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+    .webnav { display: flex; justify-content: flex-end; gap: 14px; font-size: 9pt; margin-bottom: 6px; }
+    .webnav a { color: #333; }
+  }
+  @media screen and (max-width: 760px) {
+    body { margin: 0; padding: 18px; box-shadow: none; }
+    .job { flex-direction: column; }
+    .job .dates { padding-left: 0; color: #555; }
+    table.skills td:first-child { width: 34%; }
+  }
+  @media print { .webnav { display: none; } }
+</style>
+</head>
+<body>
+<nav class="webnav"><a href="index.html">Español</a><a href="Deivy_Hernandez_CV_2026_EN.pdf">Download PDF</a></nav>
+
+<h1>DEIVY HERNÁNDEZ</h1>
+<div class="headline">Senior Full Stack Engineer: AI in production on AWS</div>
+<div class="contact">
+  Buenos Aires, Argentina (remote) &nbsp;|&nbsp; deivyhernandezperez@gmail.com &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/deivyhernandez">linkedin.com/in/deivyhernandez</a> &nbsp;|&nbsp;
+  <a href="https://github.com/deivyrene">github.com/deivyrene</a>
+</div>
+
+<h2>Summary</h2>
+<p>Full Stack Engineer with 10+ years of experience, almost 7 of them on a public-safety platform. I ship AI to production with control: an agent that handles citizen reports, a tool to build and evaluate agents without deploys, and an MCP connector backed by OAuth 2.1. I work across AWS serverless, TypeScript/Node.js, React/React Native and Terraform, and I own cloud cost (more than US$40,000 a year saved), production incidents and code quality for the team.</p>
+
+<h2>Experience</h2>
+
+<div class="job"><span class="role">Senior Full Stack Engineer, <em>SOSAFE (public-safety platform, remote)</em></span><span class="dates">Jan 2022 – Present</span></div>
+<ul>
+  <li>Designed and shipped an <b>AI agent that handles citizen reports</b>: admission, completeness and urgency classification, emergency detection, escalation to human operators and daily quality evaluation.</li>
+  <li>Built <b>Agent Studio</b>, an internal tool that lets Product author, simulate, evaluate and promote AI agents without deploys. Moved the classifiers to configurable prompts with an expand-contract rollout: replayed 200 conversations to compare, and the release shipped with 0 errors.</li>
+  <li>Built an <b>OAuth 2.1 authorization server and an MCP connector</b> for permissioned AI access to company data, plus a multi-provider LLM layer (OpenRouter) with model fallback.</li>
+  <li>Led <b>cloud cost efficiency</b> worth more than US$40,000 a year across AWS and Google Cloud: −11% monthly AWS spend, and a DynamoDB-to-DocumentDB migration of notifications that cut database cost by 54%.</li>
+  <li>Removed an Aurora bottleneck with geo-cell caching and zone-first queries: latency dropped from 740 ms to 20 ms (p99 of 40 ms). At 50 req/s, successful requests went from 78 to 10,125 out of 10,125.</li>
+  <li>Handle incidents on a serverless platform of <b>about 850 production Lambda functions</b>: hardened the API authorizer after an outage with 51,700 5XX errors (p99 of 26 ms) and fixed a memory leak (956 to 159 MiB, 0 timeouts).</li>
+  <li>Built most of the <b>mobile camera SDK</b> (iOS and Android, Kotlin Multiplatform) with cloud video storage, published to GitHub Packages. Set up iOS CI/CD with GitHub Actions and fastlane, and replaced Firebase Dynamic Links with in-house deep links (App Links and Universal Links).</li>
+  <li>Maintain infrastructure as code in <b>Terraform</b>: least-privilege IAM, Redis 7.1 upgrade, VPC endpoints, OpenSearch and alarms.</li>
+  <li>Standardized pull request quality across 6 repositories with a required check (<b>pr-guard</b>). Reviewed <b>3,500+ pull requests</b> from peers and guide the team on risky migrations, cross-team API contracts and AI-agent adoption.</li>
+  <li>Also: React Native operator app with offline mode, geospatial zone model, notifications migration to DocumentDB, and APIs and webhooks for integrators.</li>
+</ul>
+
+<div class="job"><span class="role">Full Stack Engineer, <em>SOSAFE</em></span><span class="dates">Feb 2020 – Jan 2022</span></div>
+<ul>
+  <li>React operator web portal, serverless notification, license-plate check and fleet services, and migration of Laravel services to AWS Lambda, SNS and SQS.</li>
+</ul>
+
+<div class="job"><span class="role">Full Stack Developer, <em>Centro Médico del Trabajador (Santiago, Chile)</em></span><span class="dates">Jan 2019 – Feb 2020</span></div>
+<ul>
+  <li>Integrated the SAGE ERP with the medical systems (Ruby on Rails, Angular, AWS): automated billing and data sync with no manual entry.</li>
+</ul>
+
+<div class="job"><span class="role">Full Stack Developer, <em>SIPCOM (Santiago, Chile)</em></span><span class="dates">Apr 2018 – Jan 2019</span></div>
+<ul>
+  <li>Built and maintained web applications for telecom clients with Laravel (PHP) and Angular.</li>
+</ul>
+
+<div class="job"><span class="role">Web Developer, <em>Frimecar, ApresiaSoft and Gobernación</em></span><span class="dates">Jul 2015 – Feb 2018</span></div>
+<ul>
+  <li>Built administrative management systems and public-service applications with PHP, CodeIgniter, AngularJS, Java and MySQL.</li>
+</ul>
+
+<h2>Skills</h2>
+<table class="skills">
+  <tr><td>Languages &amp; frontend</td><td>TypeScript, Node.js, React, React Native, Kotlin Multiplatform, Python, PHP (Laravel), Ruby</td></tr>
+  <tr><td>AI</td><td>LLM agents, tool calling, structured outputs, agent evaluation, MCP, OAuth 2.1, OpenRouter, Langfuse, agent-assisted development</td></tr>
+  <tr><td>Cloud &amp; infrastructure</td><td>AWS (Lambda, API Gateway, ECS, SQS/SNS, S3, CloudFront, ElastiCache), Terraform, Serverless Framework, CloudFormation, Docker, GitHub Actions, fastlane</td></tr>
+  <tr><td>Data</td><td>Aurora MySQL, PostgreSQL, DynamoDB, DocumentDB/MongoDB, Redis, OpenSearch/Elasticsearch, Firestore</td></tr>
+  <tr><td>Architecture</td><td>Serverless microservices, event-driven architecture, hexagonal, DDD, REST APIs and webhooks</td></tr>
+</table>
+
+<h2>Education, certifications and languages</h2>
+<div class="job"><span class="role">Computer Engineering, <em>CULTCA</em></span><span class="dates">2014</span></div>
+<p><b>Certification:</b> AWS Certified Cloud Practitioner. <b>Courses:</b> Generative AI &amp; Claude (Udemy) and Cloud Architecture &amp; AWS Development.</p>
+<p><b>Languages:</b> native Spanish and B2 English (technical, written and spoken).</p>
+
+</body>
+</html>
