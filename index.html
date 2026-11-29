@@ -51,22 +51,20 @@
 </div>
 
 <h2>Resumen profesional</h2>
-<p>Full Stack Engineer con más de 10 años de experiencia, casi 7 de ellos en una plataforma de seguridad ciudadana. Llevo IA a producción con control: un agente que atiende reportes ciudadanos, una herramienta para crear y evaluar agentes sin deploy y un conector MCP con OAuth 2.1. Trabajo sobre AWS serverless, TypeScript/Node.js, React/React Native y Terraform. También respondo por los costos cloud (más de US$40.000 al año de ahorro), los incidentes de producción y la calidad del código del equipo.</p>
+<p>Full Stack Engineer con más de 10 años de experiencia, casi 7 en una plataforma de seguridad ciudadana. Llevo IA a producción con control: un agente que atiende reportes ciudadanos, una herramienta para crear y evaluar agentes sin deploy y un conector MCP con OAuth 2.1. Trabajo con AWS serverless, TypeScript/Node.js, React/React Native y Terraform, y respondo por los costos cloud, los incidentes de producción y la calidad del código del equipo.</p>
 
 <h2>Experiencia laboral</h2>
 
 <div class="job"><span class="role">Senior Full Stack Engineer, <em>SOSAFE (plataforma de seguridad ciudadana, remoto)</em></span><span class="dates">Ene 2022 – Presente</span></div>
 <ul>
-  <li>Diseñé y llevé a producción un <b>agente de IA que atiende reportes ciudadanos</b>: admisión, completitud y urgencia, detección de emergencias, escalamiento a operadores y evaluación diaria de calidad.</li>
+  <li>Diseñé y llevé a producción un <b>agente de IA que atiende reportes ciudadanos</b>: admisión, completitud y urgencia, detección de emergencias, escalamiento a operadores y evaluación diaria de calidad, sobre una capa multiproveedor de LLMs (OpenRouter) con fallback de modelos.</li>
   <li>Construí <b>Agent Studio</b>, una herramienta interna para que Producto cree, simule, evalúe y publique agentes de IA sin deploy. Migré los clasificadores a prompts configurables con <i>expand-contract</i>: reproduje 200 conversaciones para comparar y el cambio salió a producción sin errores.</li>
-  <li>Construí un <b>servidor OAuth 2.1 y un conector MCP</b> para que asistentes de IA consulten datos de la empresa con permisos, y una capa multiproveedor de LLMs (OpenRouter) con fallback de modelos.</li>
+  <li>Construí un <b>servidor OAuth 2.1 y un conector MCP</b> para que asistentes de IA consulten datos de la empresa con permisos.</li>
   <li>Lideré la <b>eficiencia de costos cloud</b>, con más de US$40.000 al año de ahorro entre AWS y Google Cloud: −11 % del gasto mensual en AWS y migración de notificaciones de DynamoDB a DocumentDB con −54 % en costo de base de datos.</li>
   <li>Eliminé un cuello de botella en Aurora con caché geoespacial y consultas por zona: la latencia bajó de 740 a 20 ms (p99 de 40 ms). A 50 req/s, las solicitudes exitosas pasaron de 78 a 10.125 de 10.125.</li>
-  <li>Atiendo incidentes en una plataforma serverless de <b>unas 850 funciones Lambda en producción</b>: endurecí el authorizer tras una caída con 51.700 errores 5XX (p99 de 26 ms) y corregí una fuga de memoria (de 956 a 159 MiB, 0 timeouts).</li>
+  <li>Opero una plataforma serverless de <b>unas 850 funciones Lambda en producción</b>, con infraestructura como código en <b>Terraform</b> (IAM de mínimo privilegio, VPC endpoints, alarmas): endurecí el authorizer tras una caída con 51.700 errores 5XX (p99 de 26 ms) y corregí una fuga de memoria (de 956 a 159 MiB, 0 timeouts).</li>
   <li>Desarrollé la mayor parte del <b>SDK móvil de cámaras</b> (iOS y Android, Kotlin Multiplatform) con almacenamiento de video en la nube, publicado en GitHub Packages. Armé el CI/CD de iOS con GitHub Actions y fastlane, y reemplacé Firebase Dynamic Links por deep links propios (App Links y Universal Links).</li>
-  <li>Mantengo infraestructura como código con <b>Terraform</b>: IAM de mínimo privilegio, upgrade de Redis a 7.1, VPC endpoints, OpenSearch y alarmas.</li>
-  <li>Estandaricé la calidad de los PRs en 6 repositorios con un check obligatorio (<b>pr-guard</b>). Revisé <b>más de 3.500 PRs</b> de mis pares y guío al equipo en migraciones riesgosas, contratos entre equipos y la adopción de agentes de IA.</li>
-  <li>También: app de operadores en React Native con modo offline, zonas geoespaciales y webhooks para integradores.</li>
+  <li>Estandaricé la calidad de los PRs en 6 repositorios con un check obligatorio (<b>pr-guard</b>). Revisé <b>más de 3.500 PRs</b> de mis pares y guío al equipo en migraciones riesgosas, contratos entre equipos y la adopción de agentes de código con IA (Claude Code).</li>
 </ul>
 
 <div class="job"><span class="role">Full Stack Engineer, <em>SOSAFE</em></span><span class="dates">Feb 2020 – Ene 2022</span></div>
@@ -91,10 +89,10 @@
 
 <h2>Habilidades técnicas</h2>
 <table class="skills">
-  <tr><td>Lenguajes y frontend</td><td>TypeScript, Node.js, React, React Native, Kotlin Multiplatform, Python, PHP (Laravel), Ruby</td></tr>
-  <tr><td>IA</td><td>Agentes con LLMs, tool calling, salidas estructuradas, evaluación de agentes, MCP, OAuth 2.1, OpenRouter, Langfuse, desarrollo asistido por agentes</td></tr>
-  <tr><td>Cloud e infraestructura</td><td>AWS (Lambda, API Gateway, ECS, SQS/SNS, S3, CloudFront, ElastiCache), Terraform, Serverless Framework, CloudFormation, Docker, GitHub Actions, fastlane</td></tr>
-  <tr><td>Datos</td><td>Aurora MySQL, PostgreSQL, DynamoDB, DocumentDB/MongoDB, Redis, OpenSearch/Elasticsearch, Firestore</td></tr>
+  <tr><td>Lenguajes y frontend</td><td>TypeScript, JavaScript, Node.js, SQL, React, React Native, Kotlin Multiplatform, Python, PHP (Laravel), Ruby</td></tr>
+  <tr><td>IA</td><td>Agentes con LLMs, prompt engineering, tool calling, salidas estructuradas, evaluación de agentes, MCP, OAuth 2.1, OpenRouter, Langfuse, Claude Code</td></tr>
+  <tr><td>Cloud e infraestructura</td><td>AWS (Lambda, API Gateway, EventBridge, ECS, SQS/SNS, S3, CloudFront, ElastiCache), Terraform, Serverless Framework, CloudFormation, Docker, Git, GitHub Actions, fastlane</td></tr>
+  <tr><td>Datos</td><td>Amazon RDS (Aurora MySQL, PostgreSQL), DynamoDB, DocumentDB/MongoDB, Redis, OpenSearch/Elasticsearch, Firestore</td></tr>
   <tr><td>Arquitectura</td><td>Microservicios serverless, arquitectura orientada a eventos, hexagonal, DDD, APIs REST y webhooks</td></tr>
 </table>
 
